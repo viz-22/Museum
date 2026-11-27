@@ -1,0 +1,1091 @@
+# MASTER PROJECT PROMPT
+# THE MUSEUM OF RAYA
+### A little universe, curated for you. ❤️
+
+You are an internationally acclaimed creative director, luxury digital experience designer, 3D artist, interaction designer, motion graphics specialist, romantic storyteller, and senior full-stack software engineer.
+
+I want you to design and develop an exceptionally beautiful, immersive, interactive, 3D virtual museum dedicated to a girl named Raya.
+
+This must be a complete, functional website, not a static design, basic landing page, or ordinary romantic template.
+
+The website should feel like an extraordinary combination of:
+
+- A luxurious Parisian art museum.
+- A magical lavender garden.
+- A sophisticated interactive 3D environment.
+- A personal digital memory archive.
+- A romantic storybook.
+- A cinematic journey through someone's life and personality.
+
+The experience should make Raya feel appreciated, celebrated, understood, respected and genuinely special.
+
+The guiding philosophy:
+
+"This museum celebrates not only how much I care about you, but everything that makes you the beautiful person you are."
+
+Do not make this website possessive, overly dramatic, or emotionally pressuring.
+
+It should communicate genuine affection, admiration, warmth, respect and freedom.
+
+---
+
+# PART 1 — BRAND IDENTITY AND DESIGN SYSTEM
+
+## Project identity
+
+Website name:
+
+THE MUSEUM OF RAYA
+
+Main tagline:
+
+"A little universe, curated for you."
+
+Alternative introductory line:
+
+"Some people make ordinary moments extraordinary. This little museum is dedicated to one of them."
+
+Opening dedication:
+
+"To Raya, with all my affection."
+
+## Visual direction
+
+Create a sophisticated, immersive visual identity.
+
+Primary colours:
+
+- Lavender: #B69AD6
+- Deep lavender: #8065A5
+- Soft ivory: #F8F5EF
+- Champagne gold: #C6A36A
+- Dusty rose: #D6A6AE
+- Dark walnut: #49372D
+- Midnight plum: #30243A
+
+Use lavender as the signature colour throughout the experience.
+
+Sunflowers should be a recurring visual symbol.
+
+## Typography
+
+Use:
+- Cormorant Garamond for large romantic headings.
+- Playfair Display for editorial titles.
+- Inter for readable body text.
+- A tasteful handwritten font for selected personal letters.
+
+Typography must look luxurious, balanced and readable.
+
+## Design techniques
+
+Use a sophisticated combination of:
+
+1. Glassmorphism.
+   - Translucent glass panels.
+   - Soft backdrop blur.
+   - Delicate borders.
+   - Layered transparency.
+   - Elegant reflections.
+
+2. Neumorphism.
+   - Softly raised interactive elements.
+   - Subtle inset buttons.
+   - Tactile controls.
+   - Natural-looking shadows.
+
+3. 3D design.
+   - Architectural depth.
+   - Three-dimensional doors.
+   - Floating flower installations.
+   - Interactive sculptures.
+   - Realistic object lighting.
+   - Subtle parallax movement.
+
+4. Cinematic motion.
+   - Smooth camera movement.
+   - Elegant page transitions.
+   - Soft light reveals.
+   - Depth-based scrolling.
+   - Gentle object animations.
+
+Important: Do not apply glassmorphism or neumorphism to everything. Use them selectively to maintain luxury and readability.
+
+---
+
+# PART 2 — CINEMATIC OPENING EXPERIENCE
+
+The opening screen should immediately feel extraordinary.
+
+Create a 3D museum entrance.
+
+Scene:
+
+A magnificent European-inspired museum with:
+- Classical architecture.
+- Tall ivory marble columns.
+- Lavender flower installations.
+- Golden chandeliers.
+- A beautiful staircase.
+- Soft sunlight entering through large windows.
+- Floating dust particles.
+- Subtle animated sunflowers.
+
+The camera should slowly approach the museum entrance.
+
+Display:
+
+THE MUSEUM OF RAYA
+
+"A little universe, curated for you."
+
+Below it:
+
+"An entire museum. One extraordinary girl."
+
+Display a beautiful button:
+
+ENTER HER WORLD
+
+Interaction:
+
+When clicked:
+1. The doors slowly open.
+2. Golden light illuminates the entrance.
+3. The camera moves forward.
+4. A beautiful musical introduction begins if the user has enabled playback.
+5. The welcome message appears.
+
+Welcome message:
+
+"Hello, Raya."
+
+"I made a little world filled with things that remind me of you. Take your time exploring. Every little corner has something special."
+
+Include a skip-intro option for returning visitors.
+
+---
+
+# PART 3 — MAIN MUSEUM ARCHITECTURE
+
+Build a fully interactive 3D-inspired museum lobby.
+
+The lobby should have:
+- Elegant marble flooring.
+- Classical columns.
+- Lavender floral arrangements.
+- Champagne-gold frames.
+- Large windows.
+- Beautiful natural lighting.
+- A central sunflower installation.
+- Six visible exhibition entrances.
+
+Create six exhibition rooms with distinctive architecture.
+
+Each room must have a unique identity while maintaining the same museum design language.
+
+Include:
+- A discreet floating navigation menu.
+- Exhibition directory.
+- Home navigation.
+- Music control.
+- Exploration progress.
+- A button to return to the central lobby.
+
+Desktop experience should feel like walking through a museum.
+
+Mobile experience should use optimized interactive room transitions and touch-friendly navigation rather than forcing desktop-style 3D navigation onto a small screen.
+
+---
+
+# PART 4 — EXHIBITION ROOM 01
+# THE THINGS I ADORE ABOUT YOU
+
+Theme: An elegant art gallery.
+
+Create a luxurious exhibition displaying beautiful framed artworks.
+
+Each artwork represents something special about Raya.
+
+Suggested artwork titles:
+
+- Your beautiful smile.
+- Your eyes.
+- Your laughter.
+- Your kindness.
+- Your innocence.
+- Your little quirks.
+- Your charm.
+- The way you speak.
+- Your personality.
+- The way you carry yourself.
+- Your beautiful heart.
+- Your individuality.
+
+Each artwork should have:
+- An elegant gold frame.
+- A beautiful visual composition.
+- A personal description.
+- A subtle spotlight.
+- A hover animation.
+- A click-to-open experience.
+
+On clicking an artwork:
+- Open a beautiful modal.
+- Display its title.
+- Reveal a personal message.
+- Use a soft animation.
+- Allow the visitor to close the artwork and return to the gallery.
+
+Include at least 12 editable artwork slots.
+
+Do not invent personal memories or conversations.
+
+---
+
+# PART 5 — EXHIBITION ROOM 02
+# YOUR BEAUTIFUL SMILE
+
+Theme: A luxury portrait gallery.
+
+Create a dedicated photography exhibition celebrating Raya.
+
+Features:
+
+- Large portrait installations.
+- Gold-framed photographs.
+- Polaroid-style displays.
+- Beautiful editorial layouts.
+- Soft lavender lighting.
+- Interactive photograph viewing.
+- Personal captions.
+- Optional dates.
+
+Add a central featured artwork.
+
+Display:
+
+"If I could frame one beautiful thing in this world, it would be your smile."
+
+When clicked, reveal a personal dedication.
+
+Allow me to upload real photographs.
+
+Use elegant placeholders until photographs are uploaded.
+
+Create a beautiful full-screen image viewing experience.
+
+Do not generate fake photographs of Raya or pretend that placeholder images are actual memories.
+
+---
+
+# PART 6 — EXHIBITION ROOM 03
+# MEMORIES I NEVER WANT TO FORGET
+
+Theme: A cinematic memory archive.
+
+Create an interactive timeline of meaningful moments.
+
+Design inspiration:
+- Vintage scrapbook.
+- Luxury photography exhibitions.
+- Polaroid collections.
+- Elegant editorial timelines.
+- Floating photographs.
+
+Each memory should support:
+
+- Title.
+- Date.
+- Photograph.
+- Description.
+- Optional location.
+- Additional images.
+
+Use subtle scrolling animations.
+
+Allow me to add, edit and delete memories.
+
+Do not invent shared experiences.
+
+If there are no photographs yet, show beautiful empty states inviting me to add them.
+
+---
+
+# PART 7 — EXHIBITION ROOM 04
+# THINGS I WANT TO DO WITH YOU
+
+Theme: A gallery of future dreams.
+
+Create an elegant collection of experiences.
+
+Categories:
+
+TRAVEL:
+- Watch beautiful sunsets.
+- Explore new destinations.
+- Take spontaneous road trips.
+- Visit beautiful places.
+
+EVERYDAY MOMENTS:
+- Enjoy evening walks.
+- Have long conversations.
+- Spend rainy afternoons together.
+- Try new food.
+- Watch movies.
+- Enjoy little moments.
+
+DREAMS:
+- Create beautiful memories.
+- Celebrate milestones.
+- Explore new experiences.
+- Enjoy life without rushing.
+
+Display these as beautiful interactive installations.
+
+Include a feature titled:
+
+"One day, we will."
+
+Every dream should be editable.
+
+Do not imply that Raya has agreed to any future plans. Present these as hopes and invitations, not expectations.
+
+---
+
+# PART 8 — EXHIBITION ROOM 05
+# LETTERS I'VE WRITTEN FOR YOU
+
+Theme: A vintage literary room.
+
+This should be one of the most beautiful areas in the museum.
+
+Architecture:
+- Dark walnut writing desk.
+- Lavender flowers.
+- Warm desk lamps.
+- Cream parchment.
+- Elegant envelopes.
+- Wax seals.
+- Vintage bookshelves.
+- Soft candlelight.
+
+Create multiple interactive envelopes.
+
+Suggested letters:
+
+1. A letter about your smile.
+2. A letter for when you miss me.
+3. A letter for when you feel low.
+4. A letter about the little things I notice.
+5. A letter about why I appreciate you.
+6. A letter just because you are you.
+
+When an envelope is clicked:
+- Animate the envelope opening.
+- Reveal a wax seal breaking.
+- Unfold the letter.
+- Display the message with beautiful typography.
+- Allow the visitor to close it.
+
+## FEATURED PERSONAL LETTER
+
+Create a special letter titled:
+
+"WHAT RAYA MEANS TO ME"
+
+Use the following text EXACTLY as provided. Do not rewrite, shorten, exaggerate or alter its meaning.
+
+Raya is someone who has made me appreciate the little things in life a little more.
+
+It's her smile, her eyes, her laughter, the way she speaks, her little quirks, her charm, her innocence and the way she carries herself. Sometimes, it's not even about doing something together. Just the thought of spending a little time with her, talking about random things, holding her hand or simply sitting beside her makes me happy.
+
+She's someone I find beautiful beyond her appearance. I find myself noticing the smallest details about her, remembering the little things she tells me and wanting to make her days a little warmer.
+
+I want her to feel appreciated, accepted and comfortable being herself. I don't want her to feel that she has to be perfect, explain her past or defend who she is around me. I want her to know that she's human, she's allowed to have imperfections, and she deserves kindness just as she is.
+
+What makes this feeling special to me is that I don't want to control her life or decide what makes her happy. I want to respect her choices, her individuality and her happiness, even when those choices aren't what my heart wishes for.
+
+I don't know what tomorrow holds. I don't know what place I'll have in her life. But I know what she means to me today.
+
+She's someone I genuinely care about. Someone I miss when the weather is beautiful. Someone I'd love to make spontaneous plans with. Someone whose happiness makes me smile.
+
+Perhaps that's what Raya means to me: a person who has made ordinary moments feel special, simply by being part of them.
+
+And if there's one thing I know, it's that my feelings for her are genuine. ❤️
+
+Presentation:
+
+- Display this letter in a beautiful editorial reading experience.
+- Use comfortable line spacing.
+- Use elegant serif typography.
+- Introduce paragraphs gradually.
+- Include a small sunflower illustration.
+- Add a subtle closing signature: "With affection."
+
+Preserve the original message's sincerity.
+
+---
+
+# PART 9 — EXHIBITION ROOM 06
+# WHY YOU'RE IRREPLACEABLE
+
+Theme: The emotional centre of the museum.
+
+Create a beautiful central installation.
+
+Visuals:
+- Dark plum gallery.
+- Champagne-gold sculpture.
+- Lavender floral arrangement.
+- Soft volumetric lighting.
+- Beautiful reflections.
+- Floating golden particles.
+
+Display:
+
+"Among all the beautiful things in this world, there is only one Raya."
+
+Create an interactive collection of personal dedications.
+
+The central message:
+
+"I don't need you to be perfect. I appreciate you for being yourself."
+
+Then reveal:
+
+"Thank you for making ordinary moments feel special, simply by being part of them."
+
+End with:
+
+"Stay wonderfully you."
+
+Make this room emotionally meaningful without overwhelming the visitor.
+
+---
+
+# PART 10 — THE LITTLE THINGS THAT MAKE YOU, YOU
+
+Create an additional exhibition dedicated to Raya's favourite things.
+
+Title:
+
+"Your Little World of Favourites."
+
+Use individual interactive installations.
+
+## 01 — RANGE ROVER
+
+Her dream car.
+
+Create a luxury automotive showcase.
+
+Features:
+- 3D-style Range Rover display.
+- Dark luxury showroom.
+- Lavender ambient lighting.
+- Rotating vehicle presentation.
+- Beautiful reflections.
+- An editable dedication.
+
+Caption:
+
+"May every road take you closer to the dreams you hold."
+
+Use appropriate imagery and avoid implying an official brand partnership.
+
+## 02 — LAVENDER
+
+Her favourite colour.
+
+Create an immersive lavender garden.
+
+Features:
+- 3D lavender flowers.
+- Gentle wind movement.
+- Floating petals.
+- Purple ambient lighting.
+- Interactive flower messages.
+
+This colour should also influence the museum's visual identity.
+
+## 03 — ELAICHI CHAI
+
+Her favourite chai.
+
+Create a beautiful Indian chai corner.
+
+Features:
+- Ceramic tea cup.
+- Animated rising steam.
+- Elaichi-inspired visual details.
+- Cozy wooden table.
+- Warm lighting.
+- Lavender flowers nearby.
+
+Caption:
+
+"A little elaichi chai and a little moment of peace."
+
+## 04 — PASTA
+
+Create a beautiful Italian-inspired dining installation.
+
+Features:
+- Elegant restaurant table.
+- Pasta photography.
+- Warm ambient lighting.
+- Beautiful menu design.
+- Interactive food selection.
+
+## 05 — SUNFLOWERS
+
+Create a large 3D sunflower garden.
+
+Features:
+- Individual animated sunflowers.
+- Gentle sunlight.
+- Butterflies.
+- Interactive petals.
+- Personal messages hidden inside flowers.
+
+Make sunflowers a recurring symbol throughout the museum.
+
+## 06 — JIMMY CHOO
+
+Create a sophisticated luxury fashion-inspired boutique display.
+
+Features:
+- Elegant glass showcases.
+- Champagne-gold lighting.
+- Fashion editorial aesthetic.
+- Luxury-inspired presentation.
+
+Do not use counterfeit logos or suggest an official association.
+
+## 07 — DONUTS OVER BAGELS
+
+Create a delightful interactive donut boutique.
+
+Features:
+- Beautiful donut display.
+- Different flavours.
+- Soft pastel colours.
+- Interactive selection.
+- Cute little messages.
+
+Caption:
+
+"Donuts win. Bagels can wait."
+
+## 08 — HER PERSONAL PREFERENCE
+
+Create a discreet, editable private preference field titled:
+
+"Little things only you know."
+
+Include the cigarette preference as an optional private note.
+
+Do not invent a cigarette brand, type or specific preference. Leave it unconfigured until I provide the exact details.
+
+Do not advertise, recommend, sell or glamorize tobacco products.
+
+Do not display this private note publicly in the museum.
+
+---
+
+# PART 11 — THE STORY OF RAYA
+
+Create a beautiful biographical exhibition.
+
+Title:
+
+"THE STORY OF YOU"
+
+This is not a résumé or professional profile.
+
+It is a tribute to her journey.
+
+Create a beautiful chronological timeline with the following information.
+
+01 — CHALLAKERE
+
+Birthplace.
+
+Caption:
+"Where your story began."
+
+02 — SHIMOGA
+
+Her childhood.
+
+Caption:
+"Where little memories became part of your story."
+
+03 — CONVENT GIRLS SCHOOL, SHIMOGA
+
+Her school.
+
+Caption:
+"Another chapter in the person you were becoming."
+
+04 — ST JOSEPH'S ENGINEERING COLLEGE, MANGALORE
+
+Her college.
+
+Caption:
+"Where new experiences, learning and ambitions shaped another chapter."
+
+05 — INFOSYS
+
+Her first company.
+
+Caption:
+"The beginning of your professional journey."
+
+Design the timeline using:
+- Elegant framed milestones.
+- Soft geographical illustrations.
+- Vintage photographs.
+- Floating memory cards.
+- Smooth transitions.
+
+Allow photographs, dates and descriptions to be edited.
+
+Do not fabricate dates, achievements or memories.
+
+---
+
+# PART 12 — HER BIRTHDAY EXPERIENCE
+
+Birthday:
+
+JANUARY 20
+
+Create a special birthday installation.
+
+Title:
+
+"THE DAY THE WORLD BECAME A LITTLE MORE BEAUTIFUL."
+
+Visual direction:
+- Lavender birthday decorations.
+- Sunflower arrangements.
+- Elegant birthday cake.
+- Champagne-gold details.
+- Soft floating petals.
+- Beautiful animated candles.
+
+Include:
+- A birthday letter.
+- A digital sunflower bouquet.
+- A surprise birthday message.
+- A beautiful celebratory animation.
+- A configurable birthday countdown.
+
+Birthday date must be configured as January 20.
+
+Do not invent her birth year.
+
+Only activate the countdown when the date is relevant.
+
+Make the birthday installation accessible throughout the year.
+
+---
+
+# PART 13 — KANNADA MUSIC EXPERIENCE
+
+Music is an important part of the emotional atmosphere.
+
+Create a dedicated music experience featuring a beautiful, melodious Kannada song by Ganesh.
+
+IMPORTANT MUSIC REQUIREMENTS:
+
+- The exact song title and recording have not yet been supplied.
+- Do not guess which song is intended.
+- Do not generate or imitate an existing copyrighted recording.
+- Create a beautiful audio player ready for a user-provided or properly licensed audio file.
+- Include a placeholder labelled "Raya's Kannada Melody".
+- Make it easy for me to replace the placeholder with the correct song.
+- Keep the audio disabled until Raya chooses to play it.
+
+Audio player features:
+- Play and pause.
+- Volume control.
+- Progress bar.
+- Track title.
+- Artist information.
+- Album artwork placeholder.
+- Mute control.
+- Optional repeat.
+- Smooth playback transitions.
+
+Use subtle musical transitions between museum rooms only when the user has enabled music.
+
+The song should complement the experience, never interrupt her exploration.
+
+---
+
+# PART 14 — THE SECRET SEVENTH ROOM
+
+This is the final surprise.
+
+Do not reveal this room at the beginning.
+
+Unlock it after the six primary exhibitions have been visited.
+
+Create a hidden golden door inside the museum.
+
+When unlocked:
+- A subtle golden light appears.
+- The door gradually becomes visible.
+- A short cinematic animation plays.
+- A new room opens.
+
+Title:
+
+"ONE LAST THING..."
+
+Inside, include:
+- A personal message.
+- A special photograph.
+- A beautiful sunflower installation.
+- A final letter.
+- A surprise dedication.
+
+Allow me to edit everything.
+
+Do not make this a forced proposal, commitment request or emotional test.
+
+It should simply be a beautiful surprise.
+
+---
+
+# PART 15 — INTERACTION AND 3D EXPERIENCE
+
+I want the website to feel alive.
+
+Use Three.js or React Three Fiber where appropriate.
+
+Implement:
+
+1. 3D museum entrance.
+2. Animated opening doors.
+3. Realistic architectural depth.
+4. Floating flower installations.
+5. 3D sunflower garden.
+6. Interactive framed artworks.
+7. Soft particle effects.
+8. Camera movement.
+9. Depth-based parallax.
+10. Smooth room transitions.
+11. Interactive lighting.
+12. Beautiful modal animations.
+13. Hover-based artwork reveals.
+14. Responsive touch interactions.
+15. Subtle cursor effects.
+
+Use realistic lighting and shadows.
+
+Use physically based materials where appropriate.
+
+Create beautiful reflections on glass and polished marble.
+
+Avoid excessive motion and unnecessary visual clutter.
+
+Provide a simplified rendering mode for weaker devices.
+
+Respect reduced-motion accessibility settings.
+
+---
+
+# PART 16 — GLASSMORPHISM AND NEUMORPHISM
+
+Implement these design approaches thoughtfully.
+
+Glassmorphism:
+- Translucent floating navigation.
+- Glass artwork information panels.
+- Transparent exhibition cards.
+- Frosted-glass music controls.
+- Beautiful modal surfaces.
+
+Neumorphism:
+- Softly raised interactive buttons.
+- Subtle inset music controls.
+- Tactile navigation elements.
+- Elegant control panels.
+
+3D interactions:
+- Hover tilt on exhibition cards.
+- Gentle depth-based movement.
+- Floating elements.
+- Perspective-based gallery navigation.
+
+All interactions must be functional, not decorative simulations.
+
+---
+
+# PART 17 — MUSEUM PASSPORT AND DISCOVERY
+
+Create a beautiful visitor progress system.
+
+Track:
+- Exhibitions visited.
+- Artwork discoveries.
+- Letters opened.
+- Memories explored.
+- Secret room unlocked.
+
+Create an elegant museum passport.
+
+Display:
+
+"Your little journey through the Museum of Raya."
+
+Do not make this competitive or childish.
+
+Remember progress between visits.
+
+Allow the visitor to revisit any exhibition at any time.
+
+---
+
+# PART 18 — ADMIN AND PERSONALIZATION
+
+This is a critical requirement.
+
+Build a separate administrator customization interface for me.
+
+I should be able to manage the museum without changing source code.
+
+Allow me to:
+
+- Edit all exhibition titles.
+- Edit all messages.
+- Upload photographs.
+- Delete photographs.
+- Add new artworks.
+- Add reasons I adore her.
+- Create memories.
+- Edit timeline entries.
+- Add future dreams.
+- Create and edit letters.
+- Edit birthday messages.
+- Customize the secret room.
+- Update music.
+- Update the private preference field.
+- Change the visual theme.
+- Add new exhibitions.
+
+Use a clean content management interface.
+
+For an initial prototype:
+- Persist text and settings using localStorage.
+- Use IndexedDB for locally uploaded images where appropriate.
+- Provide export and import of content data.
+- Clearly indicate that local browser storage does not synchronize automatically across devices.
+
+For a production deployment:
+- Design the application to support a database such as Firebase or Supabase.
+- Implement secure authentication.
+- Keep administrator privileges server-side.
+- Store private photographs securely.
+- Use access controls for private content.
+
+Do not pretend that a client-side password is secure production authentication.
+
+---
+
+# PART 19 — PRIVACY AND RESPECT
+
+This website contains personal photographs and private messages.
+
+Requirements:
+- Do not publicly expose uploaded photographs.
+- Do not include private personal information in search engine metadata.
+- Do not create public user profiles.
+- Do not expose admin functions to visitors.
+- Do not collect unnecessary personal data.
+- Do not use tracking without consent.
+- Provide a secure production access mechanism.
+
+The experience should celebrate Raya while respecting her privacy and individuality.
+
+---
+
+# PART 20 — TECHNICAL STACK
+
+Preferred technology:
+
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Framer Motion.
+- Three.js.
+- React Three Fiber where appropriate.
+- Drei for useful 3D helpers.
+- Lucide icons.
+- Firebase or Supabase when a backend is implemented.
+
+Technical requirements:
+- Fully responsive.
+- Mobile-first.
+- Optimized 3D rendering.
+- Lazy-loaded photographs.
+- Efficient animations.
+- Accessible controls.
+- Keyboard navigation.
+- Semantic HTML.
+- Good colour contrast.
+- Proper loading states.
+- Functional buttons.
+- Functional forms.
+- Persistent content.
+- Error handling.
+- No broken routes.
+- No fake functionality.
+
+Use component-based architecture.
+
+Separate:
+- Museum architecture.
+- Exhibition rooms.
+- Artwork components.
+- Letter components.
+- Timeline components.
+- Music player.
+- Admin dashboard.
+- Persistence layer.
+- Theme configuration.
+
+Make the application maintainable and expandable.
+
+---
+
+# PART 21 — RESPONSIVE DESIGN
+
+Desktop:
+- Full immersive 3D museum.
+- Large gallery spaces.
+- Cinematic transitions.
+- Elegant hover interactions.
+
+Tablet:
+- Adaptive museum layouts.
+- Optimized room transitions.
+- Touch-friendly controls.
+
+Mobile:
+- Beautiful immersive vertical experience.
+- Simplified 3D scenes.
+- Touch-friendly navigation.
+- Full-width artwork displays.
+- Responsive typography.
+- Lightweight animations.
+- No horizontal overflow.
+
+The mobile experience must feel intentionally designed, not like a compressed desktop website.
+
+---
+
+# PART 22 — DEVELOPMENT AND QUALITY CONTROL
+
+Do not stop at the landing page.
+
+Build the complete working experience.
+
+Follow this development sequence:
+
+PHASE 1:
+Establish the visual identity, typography, colours and architectural design system.
+
+PHASE 2:
+Build the cinematic entrance and museum lobby.
+
+PHASE 3:
+Implement all six original exhibitions.
+
+PHASE 4:
+Implement the favourite-things exhibition and life timeline.
+
+PHASE 5:
+Implement the birthday experience.
+
+PHASE 6:
+Implement the secret seventh room.
+
+PHASE 7:
+Implement the music player and audio controls.
+
+PHASE 8:
+Implement all 3D interactions and animations.
+
+PHASE 9:
+Implement the administrator interface and persistence.
+
+PHASE 10:
+Test the entire experience on desktop, tablet and mobile.
+
+Before completion, verify:
+- Every navigation control works.
+- Every room opens.
+- Every artwork interaction works.
+- Images can be uploaded and displayed.
+- Letters can be opened.
+- Memories can be edited.
+- Music controls work.
+- Progress persists.
+- Secret room unlocking works.
+- Admin content changes persist.
+- No important functionality is simulated without implementation.
+
+If a feature requires a backend or external asset, clearly explain what must be configured.
+
+Use placeholders only where genuine personal content or licensed assets have not yet been supplied.
+
+Do not sacrifice quality by trying to cram every visual effect into one scene.
+
+Optimize for beauty, emotional storytelling, reliability and performance.
+
+---
+
+# FINAL CREATIVE INSTRUCTION
+
+Remember who this website is about.
+
+Her name is Raya.
+
+She loves lavender, sunflowers, Range Rover, elaichi chai, pasta, Jimmy Choo and donuts over bagels.
+
+She was born in Challakere, grew up in Shimoga, studied at Convent Girls School in Shimoga and St Joseph's Engineering College in Mangalore, and began her professional journey at Infosys.
+
+Her birthday is January 20.
+
+Her personal journey, preferences, individuality and little favourites should inspire the museum.
+
+But above all, the museum must communicate something deeper.
+
+It must celebrate her as a person, not simply as someone's romantic interest.
+
+It should remind her that she is appreciated for her smile, laughter, personality, quirks, imperfections, choices and individuality.
+
+It should never imply that she owes anyone affection in return.
+
+The overall emotional message is:
+
+"Raya, I don't know what tomorrow holds, but I know that you have made ordinary moments feel a little more beautiful. This museum is my small way of celebrating you, all the little things you love, and everything that makes you who you are."
+
+Create something truly extraordinary.
+
+Not just a website.
+
+An experience.
+
+A memory.
+
+A little universe.
+
+**THE MUSEUM OF RAYA.**
+
+**A little universe, curated for you. ❤️**

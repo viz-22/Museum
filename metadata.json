@@ -1,0 +1,6 @@
+{
+  "name": "The Museum of Raya",
+  "description": "A little universe, curated for you. An interactive 3D virtual museum celebrating Raya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
