@@ -9,9 +9,10 @@ import {
   X,
 } from 'lucide-react';
 import { useMuseum } from '../../utils/MuseumContext';
-import { MemoryItem } from '../../types/museum';
+import { MemoryItem, CoupleDoodleVariant } from '../../types/museum';
 import {
   CoupleDoodleSvg,
+  MEMORY_DOODLE_OPTIONS,
   pickCoupleDoodleVariant,
 } from '../ui/CharacterDoodles';
 
@@ -25,6 +26,7 @@ export const Room03Memories: React.FC = () => {
   const [date, setDate] = useState('');
   const [location, setLocation] = useState('');
   const [description, setDescription] = useState('');
+  const [doodleVariant, setDoodleVariant] = useState<CoupleDoodleVariant>('night-walk');
   const [error, setError] = useState<string | null>(null);
 
   const openCreate = () => {
@@ -33,6 +35,7 @@ export const Room03Memories: React.FC = () => {
     setDate('');
     setLocation('');
     setDescription('');
+    setDoodleVariant('night-walk');
     setError(null);
     setFormOpen(true);
   };
@@ -43,6 +46,7 @@ export const Room03Memories: React.FC = () => {
     setDate(mem.date);
     setLocation(mem.location || '');
     setDescription(mem.description);
+    setDoodleVariant(mem.doodleVariant || 'walk');
     setError(null);
     setFormOpen(true);
   };
@@ -57,9 +61,10 @@ export const Room03Memories: React.FC = () => {
     const item: MemoryItem = {
       id: editingId || `memory-${Date.now()}`,
       title: title.trim(),
-      date: date.trim() || 'Date unrecorded',
+      date: date.trim() || 'Moment kept',
       location: location.trim() || undefined,
       description: description.trim(),
+      doodleVariant,
     };
 
     updateContent((prev) => {
@@ -113,7 +118,7 @@ export const Room03Memories: React.FC = () => {
           {content.exhibitionTitles.room03Title}
         </h1>
         <p className="mt-3 max-w-2xl text-sm sm:text-base text-[#65566E] leading-relaxed">
-          An illustrated sketchbook timeline created only for real, genuine moments—never invented ones. Write down any moment you want to keep beside little doodles of two characters.
+          A vintage scrapbook timeline created only for real, genuine moments—never invented ones. Read through the shared chapters kept here beside little boy-and-girl doodles, or add another note whenever a moment belongs.
         </p>
       </header>
 
@@ -141,7 +146,7 @@ export const Room03Memories: React.FC = () => {
       ) : (
         <div className="mt-12 relative space-y-10 before:hidden md:before:block before:absolute before:left-8 before:top-4 before:bottom-4 before:w-px before:bg-[#C6A36A]/40">
           {content.memories.map((mem, idx) => {
-            const variant = pickCoupleDoodleVariant(idx + 2);
+            const variant = mem.doodleVariant ?? pickCoupleDoodleVariant(idx + 2);
             return (
               <article
                 key={mem.id}
@@ -298,6 +303,29 @@ export const Room03Memories: React.FC = () => {
                     className="mt-1.5 w-full rounded-xl border border-[#49372D]/20 bg-white px-4 py-2.5 text-sm text-[#30243A]"
                   />
                 </div>
+              </div>
+
+              <div>
+                <label
+                  htmlFor="mem-doodle"
+                  className="block text-xs font-medium uppercase tracking-wider text-[#65566E]"
+                >
+                  Character Doodle Scene
+                </label>
+                <select
+                  id="mem-doodle"
+                  value={doodleVariant}
+                  onChange={(e) =>
+                    setDoodleVariant(e.target.value as CoupleDoodleVariant)
+                  }
+                  className="mt-1.5 w-full rounded-xl border border-[#49372D]/20 bg-white px-4 py-2.5 text-sm text-[#30243A]"
+                >
+                  {MEMORY_DOODLE_OPTIONS.map((opt) => (
+                    <option key={opt.value} value={opt.value}>
+                      {opt.label}
+                    </option>
+                  ))}
+                </select>
               </div>
 
               <div>

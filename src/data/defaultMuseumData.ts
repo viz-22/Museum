@@ -50,7 +50,7 @@ export const DEFAULT_MUSEUM_CONTENT: MuseumContent = {
     room02Title: 'Your Beautiful Smile',
     room02Subtitle: 'Exhibition 02 · A portrait gallery dedicated to light',
     room03Title: 'Memories I Never Want to Forget',
-    room03Subtitle: 'Exhibition 03 · A living archive waiting for shared chapters',
+    room03Subtitle: 'Exhibition 03 · Shared chapters kept close',
     room04Title: 'Things I Want to Do With You',
     room04Subtitle: 'Exhibition 04 · Hopes, invitations, and unhurried days',
     room05Title: "Letters I've Written For You",
@@ -188,13 +188,13 @@ export const DEFAULT_MUSEUM_CONTENT: MuseumContent = {
   featuredSmileQuote:
     'If I could frame one beautiful thing in this world, it would be your smile.',
   featuredSmileDedication:
-    'Some smiles brighten a photograph; yours brightens the mood of everyone lucky enough to witness it. This centrepiece is reserved for the real moments you choose to share here.',
+    'Some smiles simply brighten a room; yours softens the whole day for everyone lucky enough to witness it. This centrepiece is held for every sketch and memory dedicated to that light.',
 
   portraits: [
     {
       id: 'portrait-01',
-      title: 'The Golden Hour Portrait',
-      caption: 'Reserved for a favourite photograph of your smile.',
+      title: 'The Golden Hour Sketch',
+      caption: 'A little sketchbook study held for your smile.',
       date: '',
       frameStyle: 'gold',
       featured: true,
@@ -202,34 +202,107 @@ export const DEFAULT_MUSEUM_CONTENT: MuseumContent = {
     {
       id: 'portrait-02',
       title: 'Candid Laughter',
-      caption: 'A quiet frame awaiting an unscripted moment.',
+      caption: 'Two little doodles sharing a sunflower and an unscripted laugh.',
       date: '',
       frameStyle: 'polaroid',
     },
     {
       id: 'portrait-03',
-      title: 'In Soft Lavender Light',
-      caption: 'Archival frame — upload a real photograph anytime.',
+      title: 'Under One Umbrella',
+      caption: 'Archival frame — quiet company on a rainy afternoon.',
       date: '',
       frameStyle: 'arch',
     },
     {
       id: 'portrait-04',
-      title: 'Sunlit Afternoon',
-      caption: 'A space held for warmth and effortless grace.',
+      title: 'Elaichi Chai Pause',
+      caption: 'A space held for warmth, conversation, and unhurried days.',
       date: '',
       frameStyle: 'gold',
     },
     {
       id: 'portrait-05',
-      title: 'A Quiet Smile',
-      caption: 'Polaroid study — ready for a personal photograph.',
+      title: 'A Quiet Evening Bench',
+      caption: 'Polaroid study — sitting beside you under soft moonlight.',
       date: '',
       frameStyle: 'polaroid',
     },
   ],
 
-  memories: [],
+  memories: [
+    {
+      id: 'memory-01',
+      title: 'Those night walks in our Oasis campus',
+      date: 'Late nights',
+      location: 'Oasis Campus',
+      description:
+        'Walking side by side down quiet pathways after the campus settled into the night—unhurried footsteps, warm lamp light, and talks that always felt too short to end.',
+      doodleVariant: 'night-walk',
+    },
+    {
+      id: 'memory-02',
+      title: 'Cab drives to office and back home',
+      date: 'Commutes together',
+      location: 'On the road',
+      description:
+        'Even ordinary traffic and daily rides back and forth felt lighter when shared in the same cab—passing city lights outside while every conversation inside made the miles disappear.',
+      doodleVariant: 'cab-drive',
+    },
+    {
+      id: 'memory-03',
+      title: 'Late night Google Meet calls',
+      date: 'Midnight hours',
+      location: 'Across our screens',
+      description:
+        'Hours slipping quietly past midnight over Google Meet—telling stories from the day, laughing when we were both half-asleep, and never quite wanting to be the first to hang up.',
+      doodleVariant: 'video-call',
+    },
+    {
+      id: 'memory-04',
+      title: 'Small fights with you',
+      date: 'Now and then',
+      location: 'Always resolved',
+      description:
+        'Little playful disagreements and brief pouts that never lasted very long—because beneath every small fight was just how much we cared, always softening back into a smile.',
+      doodleVariant: 'small-fight',
+    },
+    {
+      id: 'memory-05',
+      title: 'Those reels sharing and lovely talks',
+      date: 'Every evening',
+      location: 'Side by side',
+      description:
+        'Sending each other funny clips and reels back and forth, laughing over silly moments, and watching them turn naturally into long, warm conversations about everything under the sky.',
+      doodleVariant: 'reels',
+    },
+    {
+      id: 'memory-06',
+      title: 'WhatsApp texts with you',
+      date: 'All through the day',
+      location: 'In every message',
+      description:
+        'Random check-ins, little updates, inside jokes, and late-night replies lighting up the screen—ordinary notifications that always made the whole day feel warmer.',
+      doodleVariant: 'whatsapp',
+    },
+    {
+      id: 'memory-07',
+      title: 'Holding hands',
+      date: 'Quiet moments',
+      location: 'Right beside you',
+      description:
+        'A simple, gentle gesture that said everything without needing a single word—feeling steady, calm, and completely happy just walking or sitting with my hand in yours.',
+      doodleVariant: 'holding-hands',
+    },
+    {
+      id: 'memory-08',
+      title: 'Sitting at Sattva logo at late night',
+      date: 'Late night',
+      location: 'Sattva Logo',
+      description:
+        'Staying out late under the night sky right by the Sattva logo—peaceful silence, soft night breeze, and nowhere else in the world either of us needed to rush off to.',
+      doodleVariant: 'sattva-night',
+    },
+  ],
 
   oneDayWeWillHeading: 'One day, we will.',
   oneDayWeWillNote:

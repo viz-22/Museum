@@ -38,12 +38,29 @@ export interface PortraitItem {
   imageId?: string;
 }
 
+export type CoupleDoodleVariant =
+  | 'smile'
+  | 'sunflower'
+  | 'umbrella'
+  | 'chai'
+  | 'bench'
+  | 'walk'
+  | 'night-walk'
+  | 'cab-drive'
+  | 'video-call'
+  | 'small-fight'
+  | 'reels'
+  | 'whatsapp'
+  | 'holding-hands'
+  | 'sattva-night';
+
 export interface MemoryItem {
   id: string;
   title: string;
   date: string;
   location?: string;
   description: string;
+  doodleVariant?: CoupleDoodleVariant;
   imageId?: string;
   extraImageIds?: string[];
 }

@@ -16,7 +16,21 @@ export function loadMuseumContent(): MuseumContent {
     const raw = localStorage.getItem(CONTENT_STORAGE_KEY);
     if (!raw) return DEFAULT_MUSEUM_CONTENT;
     const parsed = JSON.parse(raw) as Partial<MuseumContent>;
-    return mergeMuseumContent(DEFAULT_MUSEUM_CONTENT, parsed);
+    const merged = mergeMuseumContent(DEFAULT_MUSEUM_CONTENT, parsed);
+
+    if (
+      Array.isArray(parsed.memories) &&
+      parsed.memories.length === 0 &&
+      parsed.exhibitionTitles?.room03Subtitle ===
+        'Exhibition 03 · A living archive waiting for shared chapters'
+    ) {
+      merged.memories = DEFAULT_MUSEUM_CONTENT.memories;
+      merged.exhibitionTitles.room03Subtitle =
+        DEFAULT_MUSEUM_CONTENT.exhibitionTitles.room03Subtitle;
+      saveMuseumContent(merged);
+    }
+
+    return merged;
   } catch {
     return DEFAULT_MUSEUM_CONTENT;
   }
